@@ -46,7 +46,7 @@ Connect the workspace to Microsoft Sentinel<br/>
 <img src="https://i.imgur.com/sWSYkTl.png" height="80%" width="80%"/>
 <br/>
 <br/>
-In Sentinel, Install the <b>Windows Security Events</b> connector.<br/>
+In Sentinel, Install the <b>Windows Security Events via AMA</b> connector.<br/>
 <img src="https://i.imgur.com/lTaOevD.png" height="80%" width="80%"/>
 <br/>
 <img src="https://i.imgur.com/lgXkJMf.png" height="80%" width="80%"/>
@@ -56,6 +56,10 @@ Create a Data Collection Rule so that our VM can forward logs into the logs anal
 <img src="https://i.imgur.com/DHAaNGy.png" height="80%" width="80%"/>
 <br/>
 <img src="https://i.imgur.com/GoN4HK2.png" height="80%" width="80%"/>
+<br/>
+<br/>
+The Azure Monitor Agent has been deployed to our VM. <br/>
+<img src="https://i.imgur.com/zz9cINt.png" height="80%" width="80%"/>
 <br/>
 <br/>
 

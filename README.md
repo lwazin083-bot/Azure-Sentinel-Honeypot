@@ -62,6 +62,10 @@ The Azure Monitor Agent has been deployed to our VM. <br/>
 <img src="https://i.imgur.com/zz9cINt.png" height="80%" width="80%"/>
 <br/>
 <br/>
+Verify log forwarding. <br/>
+<img src="https://i.imgur.com/rzQlaSK.png" height="80%" width="80%"/>
+<br/>
+<br/>
 
 
 

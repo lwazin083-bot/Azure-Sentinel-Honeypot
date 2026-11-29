@@ -1,1 +1,74 @@
 # Azure-Sentinel-Honeypot
+A Windows VM was deliberately exposed to the internet as a honeypot in Azure (resource group <b>hp-rg</b>, Virtual Machine - <b>corpnet99</b>) with ports opened. The virtual machine was monitored through Microsoft Sentinel over roughly 24 hours. The honeypot recorded multitudes of unique <b>attacking IP addresses</b>, <b>Brute force</b> attempts originating from multiple locations globally. No successful (4624) unauthorised logons occurred.
+<br/>
+<br/>
+<h2>Why this work matters</h2>
+This is throws us into real building and operating detection coverage against real adversary activity end to end, rather than just studying attacks in the abstract. This project aimed at translating actual security operations work.
+<br/>
+<ul>
+  <li><b>Detection Engineering, not just detection:</b> Rather than just consuming pre-built sample data, this project required standing up the full telemetry pipeline from zero - NSG rules, a Data Collection Rule, and Azure Monitor Agent deployment.</li>
+  <li><b>Working with unsolicited, real-world attacker data:</b>The unique attacking IPs captured here are live internet noise, requiring independent verification (cross-referencing 4624/4625 events, running the IPs through platforms like AbuseIPDB) before drawing conclusions.</li>
+  <li><b>Demonstrability:</b> The result is a reproducible lab with real metrics (attempt counts, geographic spread, timeline) </li>
+</ul>
+<br/>
+<br/>
+<p align="center">
+Create a resorce group in Azure. <br/>
+<img src="https://i.imgur.com/iLGEnRx.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Create a virtual network to which we will attach our honeypot VM. <br/>
+<img src="https://i.imgur.com/AtZFBkE.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Create and deploy the Virtual Machine (<b>corpnet99</b>. <br/>
+<img src="https://i.imgur.com/luBY7H2.png" height="80%" width="80%"/>
+<br/>
+<br/>
+configure security rule in the Network security group (in this case, rendering the virtual machine vulnerable to attacks<br/>
+<img src="https://i.imgur.com/Zjke8nm.png" height="80%" width="80%"/>
+<br/>
+<br/>
+RDP into the virtual machine and disable the Windows Firewall<br/>
+<img src="https://i.imgur.com/v4EZmkz.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Ping the VM through my own computer to make sure that we can reach <br/>
+<img src="https://i.imgur.com/V3kXUUC.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Create a Log analytics workspace. <br/>
+Ping the VM through my own computer to make sure that we can reach <br/>
+<img src="https://i.imgur.com/V3kXUUC.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Connect the workspace to Microsoft Sentinel<br/>
+<img src="https://i.imgur.com/sWSYkTl.png" height="80%" width="80%"/>
+<br/>
+<br/>
+In Sentinel, Install the <b>Windows Security Events</b> connector.<br/>
+<img src="https://i.imgur.com/lTaOevD.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/lgXkJMf.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Create a Data Collection Rule so that our VM can forward logs into the logs analytics workspace so that we can access the logs from our SIEM <br/>
+<img src="https://i.imgur.com/DHAaNGy.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/GoN4HK2.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

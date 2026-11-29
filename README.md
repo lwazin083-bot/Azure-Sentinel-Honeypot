@@ -46,7 +46,7 @@ Connect the workspace to Microsoft Sentinel<br/>
 <img src="https://i.imgur.com/sWSYkTl.png" height="80%" width="80%"/>
 <br/>
 <br/>
-In Sentinel, Install the <b>Windows Security Events via AMA</b> connector.<br/>
+In Sentinel, Install the <b>Windows Security Events</b> connector.<br/>
 <img src="https://i.imgur.com/lTaOevD.png" height="80%" width="80%"/>
 <br/>
 <img src="https://i.imgur.com/lgXkJMf.png" height="80%" width="80%"/>

@@ -51,7 +51,7 @@ In Sentinel, Install the <b>Windows Security Events</b> connector.<br/>
 <img src="https://i.imgur.com/lgXkJMf.png" height="80%" width="80%"/>
 <br/>
 <br/>
-Create a Data Collection Rule so that our VM can forward logs into the logs analytics workspace so that we can access the logs from our SIEM <br/>
+Create a Data Collection Rule so that our VM can forward logs into the log analytics workspace so that we can access the logs from our SIEM <br/>
 <img src="https://i.imgur.com/DHAaNGy.png" height="80%" width="80%"/>
 <br/>
 <img src="https://i.imgur.com/GoN4HK2.png" height="80%" width="80%"/>
@@ -65,6 +65,19 @@ Verify log forwarding. <br/>
 <img src="https://i.imgur.com/rzQlaSK.png" height="80%" width="80%"/>
 <br/>
 <br/>
+In the Defender portal, using KQL, we can go through the data captured by our SIEM monitoring the VM, and as it turns out, we have picked up more than a handful of <b>failed logons (4625)</b>. <br/>
+<img src="https://i.imgur.com/MalUWzQ.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Looking at the IPs associated with the failed logons. <br/>
+<img src="https://i.imgur.com/M2sMzxZ.png" height="80%" width="80%"/>
+<br/>
+<img src="https://i.imgur.com/nR3XRMB.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
+
+
 
 
 

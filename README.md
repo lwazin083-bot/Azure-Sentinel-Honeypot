@@ -33,13 +33,12 @@ RDP into the virtual machine and disable the Windows Firewall<br/>
 <img src="https://i.imgur.com/v4EZmkz.png" height="80%" width="80%"/>
 <br/>
 <br/>
-Ping the VM through my own computer to make sure that we can reach <br/>
+Ping the VM through my own computer to make sure that we can reach it. <br/>
 <img src="https://i.imgur.com/V3kXUUC.png" height="80%" width="80%"/>
 <br/>
 <br/>
 Create a Log analytics workspace. <br/>
-Ping the VM through my own computer to make sure that we can reach <br/>
-<img src="https://i.imgur.com/V3kXUUC.png" height="80%" width="80%"/>
+<img src="https://i.imgur.com/E7y4FvP.png" height="80%" width="80%"/>
 <br/>
 <br/>
 Connect the workspace to Microsoft Sentinel<br/>

@@ -72,9 +72,13 @@ In the Defender portal, using KQL, we can go through the data captured by our SI
 Looking at the IPs associated with the failed logons. <br/>
 <img src="https://i.imgur.com/M2sMzxZ.png" height="80%" width="80%"/>
 <br/>
+IP <b>80.94.95.83</b> appears to be the loudest with what looks like multiple accounts, <b>'ADMIN', 'ADMINISTRATOR', 'USER', 'BACKUP', 'ADMINISTRADOR', 'Test', </b> and <b>'SYSTEM'.</b> An automated username spray with a common-account word-list (note the spanish 'ADMINISTRADOR').
 <img src="https://i.imgur.com/nR3XRMB.png" height="80%" width="80%"/>
 <br/>
+<img src="https://i.imgur.com/dcjv4Un.png" height="80%" width="80%"/>
 <br/>
+<br/>
+
 
 
 

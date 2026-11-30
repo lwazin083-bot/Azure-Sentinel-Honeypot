@@ -81,7 +81,7 @@ IP <b>80.94.95.83</b> appears to be the loudest with what looks like multiple ac
 Looking at attempts by attempts. <br/>
 <img src="https://i.imgur.com/Htk046u.png" height="80%" width="80%"/>
 <br/>
-The heaviest campaign indeed came from IP 80.94.95.83 at 24610 attempts (none successful), while IP 157.15.177.26 is at 3104 attempts in about an hour, then it stopped. <br/>
+The heaviest campaign indeed came from IP <b>80.94.95.83</b> at 24610 attempts (none successful), while IP <b>157.15.177.26</b> is at 3104 attempts in about an hour, then it stopped. <br/>
 <img src="https://i.imgur.com/4pupKYU.png" height="80%" width="80%"/>
 <br/>
 <br/>

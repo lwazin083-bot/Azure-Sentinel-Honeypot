@@ -72,12 +72,21 @@ In the Defender portal, using KQL, we can go through the data captured by our SI
 Looking at the IPs associated with the failed logons. <br/>
 <img src="https://i.imgur.com/M2sMzxZ.png" height="80%" width="80%"/>
 <br/>
-IP <b>80.94.95.83</b> appears to be the loudest with what looks like multiple accounts, <b>'ADMIN', 'ADMINISTRATOR', 'USER', 'BACKUP', 'ADMINISTRADOR', 'Test', </b> and <b>'SYSTEM'.</b> An automated username spray with a common-account word-list (note the spanish 'ADMINISTRADOR').
+IP <b>80.94.95.83</b> appears to be the loudest with what looks like multiple accounts, <b>'ADMIN', 'ADMINISTRATOR', 'USER', 'BACKUP', 'ADMINISTRADOR', 'Test', </b> and <b>'SYSTEM'.</b> An automated username spray with a common-account word-list (note the spanish 'ADMINISTRADOR'). IPs 5.182.34.56 (1448 on ADMINISTRATOR) and 157.15.117.26 (3104 on administrator) are sing-account brute-forcers. <br/>
 <img src="https://i.imgur.com/nR3XRMB.png" height="80%" width="80%"/>
 <br/>
 <img src="https://i.imgur.com/dcjv4Un.png" height="80%" width="80%"/>
 <br/>
 <br/>
+Looking at attempts by attempts. <br/>
+<img src="https://i.imgur.com/Htk046u.png" height="80%" width="80%"/>
+<br/>
+The heaviest campaign indeed came from IP 80.94.95.83 at 24610 attempts (none successful), while IP 157.15.177.26 is at 3104 attempts in about an hour, then it stopped. <br/>
+<img src="https://i.imgur.com/4pupKYU.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
+
 
 
 

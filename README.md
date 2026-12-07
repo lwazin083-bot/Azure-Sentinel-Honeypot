@@ -85,6 +85,19 @@ The heaviest campaign indeed came from IP <b>80.94.95.83</b> at 24610 attempts (
 <img src="https://i.imgur.com/4pupKYU.png" height="80%" width="80%"/>
 <br/>
 <br/>
+Running the <b>80.94.95.83</b> IP through <b>AbuseIPDB</b> <br/>
+<img src="https://i.imgur.com/zV7ueeu.png" height="80%" width="80%"/>
+<br/>
+<br/>
+Some visualization by means of a line graph <br/>
+<img src="https://i.imgur.com/UkeCo3V.png" height="80%" width="80%"/>
+<br/>
+The IP ran a sustained automated spray for roughly 8 hours, while a long trail of smaller IPs probed opportunistically. 
+<img src="https://i.imgur.com/1yHcL4p.png" height="80%" width="80%"/>
+<br/>
+<br/>
+
+
 
 
 

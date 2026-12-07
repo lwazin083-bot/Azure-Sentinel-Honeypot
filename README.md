@@ -108,6 +108,7 @@ Where might our attackers be attacking from? <br/>
 <img src="https://i.imgur.com/Te1o11o.png" height="80%" width="80%"/>
 <br/>
 <br/>
+Of the <b>4624s</b>, no unauthorized logon against the VM has been successful.
 
 
 
